@@ -4836,7 +4836,7 @@ public class VoIPService extends Service implements SensorEventListener, AudioMa
 						return;
 					}
 
-					am.setMode(AudioManager.MODE_IN_COMMUNICATION);
+					am.setMode(AudioManager.MODE_NORMAL);
 				} catch (Exception e) {
 					FileLog.e(e);
 				}
